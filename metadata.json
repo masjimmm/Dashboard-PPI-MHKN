@@ -1,0 +1,8 @@
+{
+  "name": "Remix MedDoc PPI — Audit Supervisi",
+  "description": "Dashboard Audit Supervisi PPI Rumah Sakit modern dengan hak akses berbasis peran, tanda tangan digital PNG, rekapitulasi kepatuhan, ekspor PDF/Excel, dan integrasi Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
